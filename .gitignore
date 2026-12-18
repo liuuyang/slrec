@@ -1,0 +1,13 @@
+/target/
+recordings/
+clips/
+slrec.log
+# 存着 SESSDATA，别进仓库
+slrec.json
+*.flv
+*.ts
+*.mp4
+*.m4s
+
+# 发布二进制走 Release
+slrec.exe
